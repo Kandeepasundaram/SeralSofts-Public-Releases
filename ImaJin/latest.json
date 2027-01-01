@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "- Import plain-text drafts: chapters and scenes are found for you, with a preview first. Paste text directly, or start from a template.\n- Eight light and dark themes, with accent colours.\n- ImaJin can check for updates, if you say yes.",
+  "pub_date": "2027-01-01T14:11:41Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2swSWl2Z09LZE45L0tRUWtOOG14cjBENzFHbWhEWmFiMUtLRzdCelJOTEhEdVpCNnNuNkRULzg1Vzl2dFNld1hHYWNZTHpOdS9KUFRKZDVEbDZLK2FwY0NvYSsxVGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEyMjAzCWZpbGU6SW1hSmluXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApacXQ5K0xnTy9lSEp6a2Q1NXZQVUFTdlVMV1liTUVXTUwrREVMcUNydS9wZFFRRG5zS2JWcnJPOG9nOU5qTmxwTGFVYUVNc1VWTnM2OC9mVHJMYVRBQT09Cg==",
+      "url": "https://github.com/Kandeepasundaram/SeralSofts-Public-Releases/releases/download/imajin-v0.2.0/ImaJin_0.2.0_x64-setup.exe"
+    }
+  }
+}
