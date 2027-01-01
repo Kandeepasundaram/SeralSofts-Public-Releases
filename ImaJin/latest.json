@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "- The first update delivered through ImaJin itself. Nothing else has changed.",
-  "pub_date": "2027-01-01T14:21:14Z",
+  "version": "0.3.0",
+  "notes": "- Chapter details: select a chapter to note its characters, locations, date, time, plot and more beside the text. Names link to your Canon Bible, and new ones are added to it.\n- Drafts can carry the same details under a chapter heading. The story template shows how.\n- While an update installs, ImaJin locks the window after saving, so nothing typed in those last moments can be lost.\n- Update checks work on networks where one of GitHub's addresses can't be reached.",
+  "pub_date": "2027-01-01T17:57:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2swSWl2Z09LZEo4dVN1QysyOVRPaThnem1RRnF4SklPcmZiUlY5bjNnckdBQzFjekMzMThEbDJGcnVxS24wbU1QQjllNWMyYUo1UEpFT29hcVRJckxrYTQzS1pMdVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEzMDExCWZpbGU6SW1hSmluXzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQo0Q1hNTmEwSlc2RTFFeWFrTm5SVjB4OWxNYy9DVGNlK2VRMThpUS9KQUFRenBtMWhFdGkxTXFHSXdFenlLT2xWdkFzelJSODgrTmlNQmhTd3djMVRCZz09Cg==",
-      "url": "https://github.com/Kandeepasundaram/SeralSofts-Public-Releases/releases/download/imajin-v0.2.1/ImaJin_0.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2swSWl2Z09LZEtFV1FkV2ZaL1puOG85ZlU4UXpOdFdxc1VMRzYrVW9JM3gvdHcwUDBqb3h0QjdaM3lSZ0R4UWVkblpMa2s0cmIrSmtXNUZvM05BaFJUaDBUNVhuQVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI1OTM3CWZpbGU6SW1hSmluXzAuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMApIaUg2VXFrL3hLYklCUE8wQ0tBaHppMzVERzBpSG5yd2g4SWgzMkV6WE5oTUU0d3VwZ1VtTnl5anRwall1aURsdXdsQm95NXlHemJrb05xa2pVRnZEUT09Cg==",
+      "url": "https://github.com/Kandeepasundaram/SeralSofts-Public-Releases/releases/download/imajin-v0.3.0/ImaJin_0.3.0_x64-setup.exe"
     }
   }
 }
